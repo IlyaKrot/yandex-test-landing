@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru" style="scroll-behavior: smooth;">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Яндекс - шахматный турнир</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <main>
+    <section class="hero__section">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__visuals" aria-hidden="true">
+        <div class="hero__back">
+          <img class="hero__sun" src="assets/images/sun.svg" alt="" aria-hidden="true">
+          <img class="hero__composition" src="assets/images/composition.webp" alt="" aria-hidden="true">
+        </div>
+        <img class="hero__chess-group" src="assets/images/chess_group.webp" alt="" aria-hidden="true">
+      </div>
+
+      <div class="hero__inner container">
+        <a class="hero__logo" href="#" aria-label="Клуб четырёх коней">
+          <img src="assets/icons/logo.svg" alt="Клуб четырёх коней">
+        </a>
+
+        <div class="hero__content">
+          <h1 class="hero__headline">
+            <span class="hero__headline-line hero__headline-line--center">Превратите уездный город</span>
+            <span class="hero__headline-line hero__headline-line--center">в столицу</span>
+            <span class="hero__headline-line hero__headline-line--center">земного шара</span>
+          </h1>
+
+          <p class="hero__description">
+            Оплатите взнос на телеграммы для организации Международного васюкинского турнира по шахматам
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#support">Поддержать шахматную мысль</a>
+            <a class="btn btn--secondary" href="#about">Подробнее о турнире</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticker" data-ticker aria-hidden="true"></div>
+    </section>
+    <section class="debut__section container" id="support">
+      <h2 class="debut__headline">Чтобы поддержать Международный васюкинский турнир</h2>
+      <img class="debut__img" src="assets/images/chess_guys.webp" alt="Международный васюкинский турнир по шахматам">
+      <p class="debut__description">
+        посетите лекцию на тему: <span>«Плодотворная дебютная идея»</span>
+      </p>
+    </section>
+
+    <section class="table__section container">
+      <div class="table__wrap">
+        <div class="table__visual">
+          <img src="assets/images/chess_guy.webp" alt="Гроссмейстер О. Бендер">
+        </div>
+        <div class="table__content">
+          <h2 class="table__headline" id="about">
+            и Сеанс <span class="table__accent">одновременной игры в шахматы на 160 досках</span> гроссмейстера О. Бендера
+          </h2>
+          <dl class="table__list">
+            <div class="table__row">
+              <dt class="table__label">Место проведения:</dt>
+              <dd class="table__value">Клуб «Картонажник»</dd>
+            </div>
+            <div class="table__row">
+              <dt class="table__label">Дата и время мероприятия:</dt>
+              <dd class="table__value">22 июня 1927 г. в 18:00</dd>
+            </div>
+            <div class="table__row">
+              <dt class="table__label">Стоимость входных билетов:</dt>
+              <dd class="table__value">20 коп.</dd>
+            </div>
+            <div class="table__row">
+              <dt class="table__label">Плата за игру:</dt>
+              <dd class="table__value">50 коп.</dd>
+            </div>
+            <div class="table__row">
+              <dt class="table__label">Взнос на телеграммы:</dt>
+              <dd class="table__value"><s>100 руб.</s> 21 руб. 16 коп.</dd>
+            </div>
+          </dl>
+          <p class="table__note">По всем вопросам обращаться в администрацию к К. Михельсону</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stage__section container">
+      <div class="stage__head">
+        <h2 class="stage__headline">Этапы преображения</h2>
+        <h2 class="stage__subtitle">Васюков <span class="stage__caption">Будущие источники обогащения васюкинцев</span></h2>
+      </div>
+      <div class="stage__plane stage__plane--mobile">
+        <img class="stage__plane-img" src="assets/images/plane.webp" alt="" aria-hidden="true">
+      </div>
+      <div class="stage__carousel">
+        <div class="stage__viewport">
+          <div class="stage__track">
+            <div class="stage__slide">
+              <div class="stage__paper">
+                <ol class="stage__items">
+                  <li class="stage__item" data-num="1"><span class="stage__num">1</span><p class="stage__text">Строительство железнодорожной магистрали Москва-Васюки</p></li>
+                  <li class="stage__item" data-num="2"><span class="stage__num">2</span><p class="stage__text">Открытие фешенебельной гостиницы «Проходная пешка» и других небоскрёбов</p></li>
+                </ol>
+              </div>
+            </div>
+            <div class="stage__slide">
+              <div class="stage__paper">
+                <ol class="stage__items">
+                  <li class="stage__item" data-num="3"><span class="stage__num">3</span><p class="stage__text">Поднятие сельского хозяйства в радиусе на тысячу километров: производство овощей, фруктов, икры, шоколадных конфет</p></li>
+                </ol>
+              </div>
+            </div>
+            <div class="stage__slide">
+              <div class="stage__paper">
+                <ol class="stage__items">
+                  <li class="stage__item" data-num="4"><span class="stage__num">4</span><p class="stage__text">Строительство дворца для турнира</p></li>
+                  <li class="stage__item" data-num="5"><span class="stage__num">5</span><p class="stage__text">Размещение гаражей для гостевого автотранспорта</p></li>
+                </ol>
+              </div>
+            </div>
+            <div class="stage__slide">
+              <div class="stage__paper">
+                <ol class="stage__items">
+                  <li class="stage__item" data-num="6"><span class="stage__num">6</span><p class="stage__text">Постройка сверхмощной радиостанции для передачи всему миру сенсационных результатов</p></li>
+                </ol>
+              </div>
+            </div>
+            <div class="stage__slide">
+              <div class="stage__paper">
+                <ol class="stage__items">
+                  <li class="stage__item" data-num="7"><span class="stage__num">7</span>
+                    <p class="stage__text">Создание аэропорта «Большие Васюки» с регулярным отправлением почтовых самолётов и дирижаблей во все концы света, включая Лос-Анжелос и Мельбурн</p>
+                    <div class="stage__plane stage__plane--desktop">
+                      <img class="stage__plane-img" src="assets/images/plane.webp" alt="" aria-hidden="true">
+                    </div>
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="stage__nav">
+          <button class="stage__arrow stage__arrow--prev" type="button" aria-label="Предыдущий слайд">
+            <img class="arrow" src="assets/icons/arrow.svg" alt="" aria-hidden="true">
+          </button>
+          <div class="stage__dots" role="tablist">
+            <button class="stage__dot is-active" type="button" aria-label="Слайд 1"></button>
+            <button class="stage__dot" type="button" aria-label="Слайд 2"></button>
+            <button class="stage__dot" type="button" aria-label="Слайд 3"></button>
+            <button class="stage__dot" type="button" aria-label="Слайд 4"></button>
+            <button class="stage__dot" type="button" aria-label="Слайд 5"></button>
+          </div>
+          <button class="stage__arrow stage__arrow--next" type="button" aria-label="Следующий слайд">
+            <img class="arrow" src="assets/icons/arrow.svg" alt="" aria-hidden="true">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="team__section container">
+      <div class="team__head">
+        <h2 class="team__headline">Участники турнира</h2>
+        <div class="team__nav">
+          <button class="team__arrow team__arrow--prev" type="button" aria-label="Предыдущий участник">
+            <img class="arrow" src="assets/icons/arrow.svg" alt="" aria-hidden="true">
+          </button>
+          <div class="team__counter">
+            <span class="team__counter-current">1</span><span class="team__counter-sep">/</span><span class="team__counter-total">6</span>
+          </div>
+          <button class="team__arrow team__arrow--next" type="button" aria-label="Следующий участник">
+            <img class="arrow" src="assets/icons/arrow.svg" alt="" aria-hidden="true">
+          </button>
+        </div>
+      </div>
+      <div class="team__viewport">
+        <ul class="team__track">
+          <li class="team__card">
+            <div class="team__avatar"><img src="assets/images/user_img.webp" alt="" aria-hidden="true"></div>
+            <h3 class="team__name">Хозе-Рауль Капабланка</h3>
+            <p class="team__role">Чемпион мира по шахматам</p>
+            <a class="team__btn" href="#">Подробнее</a>
+          </li>
+          <li class="team__card">
+            <div class="team__avatar"><img src="assets/images/user_img.webp" alt="" aria-hidden="true"></div>
+            <h3 class="team__name">Эммануил Ласкер</h3>
+            <p class="team__role">Чемпион мира по шахматам</p>
+            <a class="team__btn" href="#">Подробнее</a>
+          </li>
+          <li class="team__card">
+            <div class="team__avatar"><img src="assets/images/user_img.webp" alt="" aria-hidden="true"></div>
+            <h3 class="team__name">Александр Алехин</h3>
+            <p class="team__role">Чемпион мира по шахматам</p>
+            <a class="team__btn" href="#">Подробнее</a>
+          </li>
+          <li class="team__card">
+            <div class="team__avatar"><img src="assets/images/user_img.webp" alt="" aria-hidden="true"></div>
+            <h3 class="team__name">Арон Нимцович</h3>
+            <p class="team__role">Чемпион мира по шахматам</p>
+            <a class="team__btn" href="#">Подробнее</a>
+          </li>
+          <li class="team__card">
+            <div class="team__avatar"><img src="assets/images/user_img.webp" alt="" aria-hidden="true"></div>
+            <h3 class="team__name">Рихард Рети</h3>
+            <p class="team__role">Чемпион мира по шахматам</p>
+            <a class="team__btn" href="#">Подробнее</a>
+          </li>
+          <li class="team__card">
+            <div class="team__avatar"><img src="assets/images/user_img.webp" alt="" aria-hidden="true"></div>
+            <h3 class="team__name">Остап Бендер</h3>
+            <p class="team__role">Гроссмейстер</p>
+            <a class="team__btn" href="#">Подробнее</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="ticker" data-ticker aria-hidden="true"></div>
+      <div class="footer__inner container">
+        <p class="footer__disclaimer">
+          Все персонажи, события и цитаты являются вымышленными и не принадлежат создателям сайта. С подробностями можно познакомиться в главе XXXIV романа Ильи Ильфа и Евгения Петрова «Двенадцать стульев».
+        </p>
+      </div>
+    </footer>
+  </main>
+  <script src="js/ticker.js" defer></script>
+  <script src="js/carousel-members.js" defer></script>
+  <script src="js/carousel-stages.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

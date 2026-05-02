@@ -1,0 +1,52 @@
+:root {
+  /* Colors */
+  --color-bg-hero: #e9ded4;
+  --color-bg-card: #d9d9d9;
+  --color-text-primary: #313131;
+  --color-text-dark: #1f1f1f;
+  --color-text-logo: #595653;
+  --color-accent-red: #f54932;
+  --color-accent-yellow: #fbce51;
+  --color-accent-blue: #3057a2;
+  --color-white: #ffffff;
+
+  /* Font families */
+  --font-family-serif: Merriweather, serif;
+  --font-family-sans: 'Golos Text', sans-serif;
+
+  /* Font sizes */
+  --font-size-base: 1rem;        /* 16px */
+  --font-size-body: 1.125rem;    /* 18px */
+  --font-size-label: 1.25rem;    /* 20px */
+  --font-size-ticker: 1.375rem;  /* 22px */
+  --font-size-heading-xs: 1.5rem;   /* 24px */
+  --font-size-heading-s: 1.75rem;   /* 28px */
+  --font-size-heading-m: 2.25rem; /* 36px */
+  --font-size-heading-l: 3.375rem; /* 54px */
+  --font-size-heading-xl: 3.75rem;  /* 60px */
+
+  /* Font weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Line heights */
+  --line-height-tight: 1.1;
+  --line-height-heading: 1.2;
+  --line-height-body: 1.3;
+  --line-height-section: 1.35;
+
+  /* Border radius */
+  --radius-pill: 66px;
+  --radius-button-alt: 62px;
+  --radius-badge: 60px;
+  --radius-round: 50%;
+
+  /* Spacing */
+  --spacing-xs: 12px;
+  --spacing-sm: 14px;
+  --spacing-md: 16px;
+  --spacing-lg: 18px;
+  --spacing-xl: 56px;
+}
